@@ -1,1 +1,1 @@
-Collection of my solutions to questions from https://projecteuler.net/
+My solutions for problems from https://projecteuler.net/
