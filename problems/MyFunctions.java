@@ -21,6 +21,16 @@ public class MyFunctions
         }
         return Math.abs(a);
     }
+    public static BigInteger gcd(BigInteger a, BigInteger b)
+    {
+        while(b != BigInteger.ZERO)
+        {
+            BigInteger t = a.mod(b);
+            a = b;
+            b = t;
+        }
+        return a.abs();
+    }
     public static long factorial(long n) {
         long res = 1L;
         for (long i = 2; i <= n; i++) {
