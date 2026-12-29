@@ -1,4 +1,4 @@
-### Project Euler
+## Project Euler
 My solutions for problems from https://projecteuler.net/
 
 ### Current Progress:
